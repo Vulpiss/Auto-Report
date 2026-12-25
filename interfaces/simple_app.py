@@ -20,6 +20,7 @@ from app.pipeline import export_analysis
 from app.profile_library import recall, remember
 from interfaces.dashboard_views import render_view
 from interfaces.import_feedback import render_diagnostics
+from interfaces.spreadsheet_download import render_spreadsheet_download
 
 def find_remembered(raw):
     # ASCII-only samples fit several encodings. Reuse a unique saved match,
@@ -228,6 +229,7 @@ with st.expander("Plik i ustawienia", expanded="easy_parsed" not in st.session_s
         st.stop()
 parsed = st.session_state["easy_parsed"]
 st.caption(f"Plik sprawdzony: {len(parsed.rows):,} pozycji.")
+render_spreadsheet_download(raw, profile, identity, key="easy_spreadsheet")
 if parsed.quality.get("warnings"):
     with st.expander("Braki w danych dodatkowych — sprawdź ograniczenia raportu"):
         render_diagnostics(parsed.quality, key="easy_optional_problems")

@@ -17,6 +17,7 @@ command=[sys.executable,"-m","PyInstaller","--noconfirm","--onedir","--windowed"
          "--specpath",str(ROOT/"build"),"--collect-all","streamlit","--collect-all","altair",
          "--copy-metadata","streamlit","--hidden-import","app.profile_library","--hidden-import","app.simple_import","--hidden-import","app.analysis","--hidden-import","app.analyst_tools","--hidden-import","app.business","--hidden-import","app.workspace","--hidden-import","app.editable_presentation","--hidden-import","app.pipeline",
          "--hidden-import","app.presentation","--hidden-import","app.dashboard_model","--hidden-import","app.dashboard_render","--hidden-import","interfaces.dashboard_views","--hidden-import","interfaces.import_feedback","--hidden-import","app.pdf_report","--hidden-import","pandas","--hidden-import","altair",
+         "--hidden-import","interfaces.spreadsheet_download",
          "--add-data",str(ROOT/"assets")+";assets","--add-data",str(ROOT/"interfaces")+";interfaces",
          "--add-data",str(ROOT/"sample_data")+";sample_data",str(ROOT/"dashboard_entry.py")]
 subprocess.run(command,cwd=ROOT,check=True)

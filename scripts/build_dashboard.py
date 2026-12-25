@@ -8,6 +8,7 @@ command=[sys.executable,"-m","PyInstaller","--noconfirm","--onedir","--name","Au
          "--specpath",str(ROOT/"build"),"--collect-all","streamlit","--collect-all","altair",
          "--copy-metadata","streamlit","--hidden-import","app.analysis","--hidden-import","app.pipeline",
          "--hidden-import","app.pdf_report","--hidden-import","pandas","--hidden-import","altair",
+         "--hidden-import","interfaces.spreadsheet_download",
          "--add-data",str(ROOT/"interfaces")+";interfaces",
          "--add-data",str(ROOT/"sample_data")+";sample_data",str(ROOT/"dashboard_entry.py")]
 subprocess.run(command,cwd=ROOT,check=True)

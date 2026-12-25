@@ -10,7 +10,7 @@ Przykłady i demonstracja korzystają wyłącznie ze sztucznych danych.
 
 | Wersja | Pobieranie | Status |
 |---|---|---|
-| **2 - bieżąca aplikacja** | [Windows ZIP](https://github.com/Vulpiss/Auto-Report/releases/download/v0.2.0-beta.1/AutoReportAnalyst-Windows-2026-10-06-hardening.zip) · [opis wydania](https://github.com/Vulpiss/Auto-Report/releases/tag/v0.2.0-beta.1) | **Beta / pre-release**, do kontrolowanych testów |
+| **2 - bieżąca aplikacja** | [Paczki i opis wydania](https://github.com/Vulpiss/Auto-Report/releases) | **Beta / pre-release**, do kontrolowanych testów |
 | **1 - początkowe MVP** | [kod i opis archiwalnego wydania](https://github.com/Vulpiss/Auto-Report/releases/tag/v0.1.0) · [instrukcja wersji 1](docs/LEGACY_MVP.md) | Archiwum z 21.06.2026, do porównania rozwoju |
 
 [Test wersji 2 krok po kroku](docs/TRY_IT.md) ·
@@ -33,7 +33,9 @@ Bieżące wydanie ma szablon PDF 4 oraz nowe kontrole odporności.
 
 ## Uruchomienie na Windows
 
-Aktualne wydanie: **`AutoReportAnalyst-Windows-2026-10-06-hardening.zip`**
+Po sprawdzeniu pliku CSV przycisk **Przygotuj kopię danych do Excela** tworzy XLSX,
+w którym dane wejściowe są zapisane jako tekst. Kopia zachowuje m.in. zera z przodu
+identyfikatorów i tekst wyglądający jak formuła.
 do pobrania z [GitHub Releases](https://github.com/Vulpiss/Auto-Report/releases/tag/v0.2.0-beta.1).
 Lokalne kompilacje pozostają w katalogu `release/`; pliki EXE i ZIP są
 załącznikami wydania i nie są przechowywane w historii kodu Git.

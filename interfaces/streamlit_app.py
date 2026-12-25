@@ -11,6 +11,7 @@ from app.dashboard_model import make_model,VIEW_NAMES
 from app.presentation import export_pptx
 from app.pipeline import export_analysis
 from interfaces.import_feedback import render_diagnostics
+from interfaces.spreadsheet_download import render_spreadsheet_download
 from app.pdf_report import money
 from interfaces.dashboard_views import render_view, render_business
 from app.workspace import preview, propose, profile_state, decode_document, verify_source, encode_session
@@ -166,6 +167,7 @@ if "parsed" not in st.session_state:
     st.info("Wczytaj CSV lub dane demonstracyjne w panelu „Dane i konfiguracja”.")
     st.stop()
 parsed=st.session_state["parsed"]
+render_spreadsheet_download(raw, profile, identity, key="advanced_spreadsheet")
 if parsed.quality.get("warnings"):
     with st.expander("Braki w danych dodatkowych — sprawdź ograniczenia raportu"):
         render_diagnostics(parsed.quality,key="advanced_optional_problems")
